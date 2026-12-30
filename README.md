@@ -1,18 +1,27 @@
-# 💫 About Me:
-Currently working on multiple client projects, while dedicating my free-time to build Penguino Social.<br>
+# Vladimir Laskin
 
+Co-founder of [V and Bruno](https://vandbruno.net/), a web design and development studio in Sharjah, UAE, with designer Gabriela Bruno. We build websites, web applications, and local-first AI tools for businesses: software that is easy to set up, clear at a glance, and checked by code rather than trusted on faith. Clients own the code, and the means to change it (through VB Harness).
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/viktorovich) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/v-and-bruno) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/VladimirAtHQ) 
+### Flagship: [VB Harness](https://github.com/V-and-Bruno/vb-harness-for-agentic-building)
 
-# 💻 Tech Stack:
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=viktotovich&theme=dark&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=viktotovich&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=viktotovich&theme=dark&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+Gets real coding work out of AI models, including small models running on an ordinary computer. **The model proposes, plain code checks, you decide.**
 
----
-[![](https://visitcount.itsvg.in/api?id=viktotovich&icon=0&color=0)](https://visitcount.itsvg.in)
+- TypeScript run directly by Node.js, zero runtime dependencies, Apache-2.0. Desktop app and CLI ([docs](https://vb-harness.vandbruno.net)).
+- Isolated git worktrees, written safety invariants tested on every change (111 test files), `SECURITY.md`, and a full architecture log (`docs/decisions.md`).
+- Checked locally in one command (`npm run check`) before changes are merged. No hosted CI.
+- Built on measurements and facts: in an internal benchmark on 14 hard tasks with one small local model, the plain model and the first harness version both solved 1 of 14. Diagnosing why led to a planning fix that raised first-try file targeting from 5/78 to 20/78 — full end-to-end re-measurement is in progress.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### Also building
+
+- **[VB Scoot](https://github.com/V-and-Bruno/vb-scoot)** *(early, v0.6.4)* — A web framework for Cloudflare designed so small local models can drive it: the model answers small questions, and VB Scoot makes the structural decisions, writes the code, and checks the output. Supports static sites or web apps with sign-in and a team panel. TypeScript, 36 test files, Apache-2.0. Agentic era Ruby on Rails, targeting smaller local models.
+
+- **[astro-7-finetune-kit](https://github.com/V-and-Bruno/astro-7-finetune-kit)** *(v0.1 snapshot)* — A verified Q&A dataset and pipeline for Astro 7 (1,467 examples toward a 3,500 target), with deterministic rule checks, `astro check` validation on code blocks, semantic deduplication, and 427 hand-written judge verdicts. Apache-2.0.
+
+### How I work
+
+- **Stack:** TypeScript, Astro, AdonisJS, React, Tailwind CSS, Cloudflare Workers, D1, and Drizzle, tested with Vitest and Playwright.
+- **Process:** Decisions written down, safety rules enforced in tests, and benchmarks reported with their failures intact.
+
+### Contact
+
+[vandbruno.net](https://vandbruno.net/) · [LinkedIn](https://linkedin.com/in/viktorovich) · [X](https://x.com/VladimirAtHQ) · [Reddit](https://reddit.com/user/v-and-bruno)
