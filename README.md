@@ -1,6 +1,8 @@
 # Vladimir Laskin
 
-Co-founder of [V and Bruno](https://vandbruno.net/), a web design and development studio in Sharjah, UAE, with designer Gabriela Bruno. We build websites, web applications, and local-first AI tools for businesses: software that is easy to set up, clear at a glance, and checked by code rather than trusted on faith. Clients own the code, and the means to change it (through VB Harness).
+Co-founder of [V and Bruno](https://vandbruno.net/), a web design and development studio in Sharjah, UAE, with designer Gabriela Bruno. We build websites, web applications, and local-first AI tools for businesses: software that is easy to set up, clear at a glance, and checked by code rather than trusted on faith. Clients own the code, and own the means to change it (through VB Harness).
+
+I also write at [vandbruno.net/articles](https://vandbruno.net/articles).
 
 ### Flagship: [VB Harness](https://github.com/V-and-Bruno/vb-harness-for-agentic-building)
 
@@ -24,4 +26,4 @@ Gets real coding work out of AI models, including small models running on an ord
 
 ### Contact
 
-[vandbruno.net](https://vandbruno.net/) · [LinkedIn](https://linkedin.com/in/viktorovich) · [X](https://x.com/VladimirAtHQ) · [Reddit](https://reddit.com/user/v-and-bruno)
+[vandbruno.net](https://vandbruno.net/) · [Articles](https://vandbruno.net/articles) · [LinkedIn](https://linkedin.com/in/viktorovich) · [X](https://x.com/VladimirAtHQ) · [Reddit](https://reddit.com/user/v-and-bruno)
